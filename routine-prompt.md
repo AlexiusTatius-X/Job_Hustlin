@@ -46,8 +46,8 @@ workflow for this run:
    current week tab using the exact Composio tools in `references/sheet-format.md`.
 8. Email the digest to the address in `config/profile.md` via Gmail, formatted per
    `references/email-format.md`.
-9. End with exact accounting. Every due company must be `unchanged`, `scanned`, or
-   `error`, and due must equal the sum of those states. Reconcile every unseen candidate
+9. End with exact accounting. Every due company must be `feed`, `unchanged`, `scanned`,
+   or `error`, and due must equal the sum of those states. Reconcile every unseen candidate
    to JD opened, inline JD used, or JD error. If either check fails, mark the run PARTIAL
    and list unprocessed due companies; do not claim the run completed.
 
