@@ -35,6 +35,34 @@ A posting must pass ALL of these or it is discarded (never logged, never emailed
 
 4. **Not an internship.** Reject intern / co-op / trainee-only / apprenticeship postings.
 
+### Reject these: they were logged by mistake in Oct-Dec 2026
+Past runs logged these, and every one of them breaks a rule above. Reject them on sight:
+- **SRE or ops work under a dev title:** e.g. "Software Engineer II - Unix, Shell, DB
+  ..., SRE" (JPMorgan). If the title or the first responsibilities say SRE, production
+  support, L2/L3, or runbooks, it is SRE-only.
+- **Test roles:** "Software Development Engineer in Test", "SDET", "Junior SDE in Test",
+  QA automation. These are QA/SDET-only, whatever level they are.
+- **Hardware-side engineering:** Qualcomm "Associate Engineer - WLAN Firmware", "RF SW",
+  "Audio DSP", "Camera", "Graphics Development", or a bare "Engineer" whose JD is
+  firmware, drivers, DSP, silicon or verification. These are not core application/
+  platform software development for this search.
+- **Data work under a dev title:** e.g. "Software Engineer II - Python, Spark, SQL" where
+  the JD is pipelines and ETL. Treat it as Data Engineer.
+- **Non-dev titles that only contain "Engineer":** "Systems Engineering Associate",
+  "Salesforce Application Engineer", "Web Solutions Engineer", "Technical Services
+  Engineer". These are configuration, solutions or support roles.
+- **Level II at companies where II means 3+ years:** Amazon "SDE II", Meesho "SDE II",
+  Flipkart "SDE 2". (Google "Software Engineer II" and JPMorgan "Software Engineer II"
+  are often open to 1-2 years: let the JD's stated years decide.)
+
+### Reading the experience line
+- Use the **smallest** stated minimum. "2+ years" and "1-3 years" pass (minimum 2 and 1).
+  "3+ years", "minimum 3 years" and "3-5 years" fail.
+- Years tied to a degree ("4-year degree", "B.Tech + 2 years" for a different track) are
+  not an experience requirement.
+- Basic/minimum qualifications decide. Preferred qualifications asking for more years do
+  not cause a rejection.
+
 ## Step 2 — Fit score (0–10, rule-based, NO résumé)
 
 Sum the four components; clamp to 0–10.

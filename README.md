@@ -9,10 +9,15 @@ Sheet, logs new matches, and emails a digest.
 ## How it works
 
 ```
-Claude Routine (3×/day, IST)
-      │  clones this repo, loads the job-scout skill
+GitHub Action "job feeds" (07:15 / 13:15 / 19:15 IST, free)
+      │  scout/feeds.py: public ATS JSON feeds (Greenhouse, Lever, SmartRecruiters,
+      │  Amazon, Eightfold, Oracle, Workday, Rippling, Atlassian) → code filters
+      │  (config/filters.yaml) → full JD per new job → commits state/pending.json
       ▼
-Firecrawl MCP ──► search / map / scrape / extract each company's careers site
+Claude Routine (08:00 / 14:00 / 20:00 IST)
+      │  clones this repo, loads the job-scout skill, reads state/pending.json
+      ▼
+Firecrawl MCP (morning run only) ──► companies with no feed, or whose feed failed
       ▼
 classify + filter (SDE, 0–2 yrs, on-site India) ──► rank (rule-based fit)
       ▼
@@ -27,6 +32,11 @@ Gmail connector ──► email digest of new jobs
 | --- | --- |
 | `.claude/skills/job-scout/SKILL.md` | Entry-point skill: end-to-end workflow |
 | `.claude/skills/job-scout/references/` | On-demand detail (ATS patterns, rubric, formats) |
+| `scout/feeds.py` | Free feed collector run by the GitHub Action (`--dry-run` to test locally) |
+| `config/filters.yaml` | Hard filters applied in code (title allow/deny, India, years) |
+| `state/` | Written by the Action: `pending.json`, `feed_health.json`, `feed_seen.json` |
+| `.github/workflows/feeds.yml` | Schedule for the feed collector |
+| `.claude/skills/job-apply/` | Local skill: fills applications in Chrome from the sheet |
 | `config/profile.md` | Search criteria, notify email, sheet URL, week anchor |
 | `config/companies.yaml` | Target companies → ATS type + careers URL |
 | `routine-prompt.md` | Paste-in prompt for `claude.ai/code/routines` |

@@ -81,9 +81,16 @@ Week 01 · 25–31 Aug 2026   (Mon–Sun, IST)
 ```
 Row 2 — column headers:
 
-| A | B | C | D | E | F | G | H | I |
-|---|---|---|---|---|---|---|---|---|
-| Date | Run (IST) | Company | Role Title | Location | Exp | Fit | Job URL | Status |
+| A | B | C | D | E | F | G | H | I | J |
+|---|---|---|---|---|---|---|---|---|---|
+| Date | Run (IST) | Company | Role Title | Location | Exp | Fit | Job URL | Status | Apply |
+
+Column **J Apply** belongs to the user and the local `job-apply` skill. The routine writes
+the header `Apply` when it creates a week tab, writes nothing else in column J, and
+never changes column I after the first write. The user types `yes` (apply), `no`
+(skip) or leaves it blank. The local apply flow then sets column I to `Applied dd Mon`,
+`Filled dd Mon` (filled, waiting for the user to press Submit), `Blocked: <reason>` or
+`Closed`. Job rows are appended to columns A:I only.
 
 Then, for each day that has new jobs, a **day-header separator row** followed by that
 day's job rows.

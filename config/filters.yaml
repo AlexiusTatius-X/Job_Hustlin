@@ -1,0 +1,126 @@
+# Hard filters applied IN CODE by scout/feeds.py before anything reaches Claude.
+# They only remove clear non-matches; the routine still makes the final call per
+# references/matching-rubric.md. Each entry is a Python regex, matched case-insensitively
+# as a whole word. Built 2026-12-08 from the roles that slipped through in Oct-Dec
+# (SRE, SDET, firmware/DSP, data/Spark, "SDE II", "Systems Engineering Associate").
+# To allow a category again (for example embedded or graphics), delete its line.
+
+# The title must contain one of these to be a candidate at all.
+title_allow:
+  - engineer
+  - engineering
+  - developer
+  - sde
+  - swe
+  - programmer
+  - technical staff
+  - mts
+
+# Any of these in the title drops the job.
+title_deny:
+  # seniority
+  - senior
+  - sr\.?
+  - staff engineer
+  - staff software
+  - principal
+  - lead
+  - manager
+  - director
+  - head
+  - architect
+  - vp
+  - vice president
+  - avp
+  - sde[\s-]*(ii|2|iii|3)
+  - software development engineer[\s-]*(ii|iii|2|3)
+  - engineer[\s-]*(iii|3|iv)
+  # not a full-time job
+  - intern
+  - internship
+  - apprentice
+  - trainee
+  - co-?op
+  # Only whole job types below, never team names: "Software Engineer, Support Tools" or
+  # "..., Analytics Infrastructure" are real dev roles and must reach the routine.
+  # data / ML / research
+  - data scientist
+  - data engineer
+  - data analyst
+  - machine learning engineer
+  - ml engineer
+  - mlops
+  - ai engineer
+  - ai/ml engineer
+  - applied scientist
+  - research scientist
+  - research engineer
+  # not software development
+  - sre
+  - site reliability
+  - devops engineer
+  - sdet
+  - in test
+  - qa engineer
+  - quality assurance
+  - test engineer
+  - support engineer
+  - sales engineer
+  - solutions engineer
+  - consultant
+  - designer
+  - product manager
+  - program manager
+  - project manager
+  - recruit\w*
+  - marketing
+  - systems engineering associate
+  - salesforce application engineer
+  - technical services engineer
+  # hardware side (the JD decides for anything less clear)
+  - firmware
+  - dsp
+  - rf
+  - asic
+  - vlsi
+  - verification engineer
+  - analog
+  - mechanical
+  - electrical
+  - civil
+
+# The location string must mention India or an Indian city.
+india_locations:
+  - india
+  - ind
+  - bengaluru
+  - bangalore
+  - hyderabad
+  - noida
+  - gurgaon
+  - gurugram
+  - pune
+  - chennai
+  - mumbai
+  - delhi
+  - kolkata
+  - ahmedabad
+  - jaipur
+  - kochi
+  - thiruvananthapuram
+  - coimbatore
+  - mysuru
+  - mysore
+  - indore
+  - chandigarh
+
+# A location that is only this (e.g. "Remote", "Remote - India") is rejected.
+remote_only: '(remote|work from home|wfh)([\s,-]*(india|in|apac))?'
+
+# Reject when the SMALLEST "N years" requirement in the JD is above this.
+# "2+ years" and "1-3 years" pass (minimum <= 2); "3+ years" does not.
+max_min_years: 2
+
+# Drop jobs whose posted date is older than this many days. Undated jobs are kept;
+# the collector's own first-seen time stands in for their date.
+max_posted_age_days: 2

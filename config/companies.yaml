@@ -2,11 +2,12 @@
 #
 # Fields per entry:
 #   name         : display name
-#   tier         : scan cadence (A | B | C) — how often this company is scanned:
-#                    A = every run (3x/day)
-#                    B = once/day — only the day's first (morning) run
-#                    C = ~2x/week — only the first run on Monday & Thursday
-#                  See config/profile.md + SKILL.md step 3 for the exact time rule.
+#   tier         : Firecrawl cadence (A | B | C). Companies whose listing_url is a free
+#                  JSON feed (see scout/feeds.py) are collected by the GitHub Action and
+#                  checked on every run whatever their tier. For the rest:
+#                    A, B = every morning run
+#                    C    = the morning run on Monday & Thursday
+#                  See config/profile.md + SKILL.md steps 2b and 3.
 #   ats          : applicant-tracking system → picks the reference file
 #                  (workday | greenhouse | lever | ashby | smartrecruiters |
 #                   icims | oracle | successfactors | eightfold | custom)

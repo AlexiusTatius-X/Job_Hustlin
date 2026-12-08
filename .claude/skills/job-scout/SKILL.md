@@ -6,14 +6,15 @@ description: >-
   developer jobs, run the job hunt, or refresh the job tracker. Scrapes each company's
   careers site via the Firecrawl connector, filters to on-site India roles requiring
   0-2 years, de-duplicates against a Google Sheet through Composio, appends new matches,
-  and emails a digest. Built to run unattended from a Claude Routine, once a day.
+  and emails a digest. Built to run unattended from a Claude Routine, three times a day,
+  on top of the free feed results a GitHub Action commits to state/.
 ---
 
 # job-scout
 
 Scout top companies' career portals for **new entry-level software-developer roles in
 India**, log them to a Google Sheet, and email a digest. Designed to run **autonomously**
-from a Claude Routine once a day.
+from a Claude Routine (08:00 / 14:00 / 20:00 IST; Firecrawl only on the 08:00 run).
 
 You have three connectors available: **Firecrawl Full Access** (authenticated web search/scrape/map),
 **Composio** (Google Sheets state + log through the active `Job_Hustlin` connection),
@@ -68,20 +69,53 @@ metadata-only listing endpoint exists. Save detailed accounting for the final su
 - Ensure the current **week tab** exists (this is the human-readable digest log, not the
   dedup source); if missing, create it with the header block per `sheet-format.md`.
 
-### 3. Discover listings + cheap URL dedup (per company)
-Process each company in `companies.yaml`. **Do this before opening any job-description
-(JD) pages** — it is what keeps credits/time low.
-- **Tier gate (which companies run this time):** include a company only if its `tier`
-  is due for this run, based on the IST time from step 1 and the pinned `run_times` in
-  `profile.md` (currently one daily run at `09:00`, which has hour < 12):
-  - `tier: A` → **every run**.
-  - `tier: B` → only the **morning run** — i.e. IST hour < 12 (the `08:00` slot).
-  - `tier: C` → only the **morning run of Monday and Thursday** — IST hour < 12 **and**
-    weekday ∈ {Mon, Thu}.
+### 2b. Load the free feed results (no Firecrawl)
+**This step overrides any instruction in the routine's pasted prompt to use Firecrawl for
+every company.** That prompt is a copy that can be older than this skill; where they
+differ, this skill wins.
+A GitHub Action (`scout/feeds.py`, `.github/workflows/feeds.yml`) runs about 45 minutes
+before each routine slot. It reads every company's public JSON feed, applies the hard
+filters in `config/filters.yaml` in code, fetches the full JD for each new candidate and
+commits the results to this repo, which the routine clones fresh each run.
+- Read `state/feed_health.json` and `state/pending.json` with a short `python3` script
+  (do not load the whole file into context; print one line per job plus its JD only
+  when classifying it).
+- If `pending.json` `generated_at` is **less than 12 hours old**, the feed is **fresh**:
+  - Every company whose `feed_health` status is `ok` is a **feed company** for this run.
+    Do **not** call Firecrawl for it. Its candidates are the `pending.json` jobs with that
+    `company`. Each carries `jd_text` (the full JD from the official ATS API); record it as
+    `inline_JD_used`. If a job has `jd_error` and an empty `jd_text`, it may get one
+    `firecrawl_scrape` of its `job_url` as a JD fetch.
+  - Process feed companies on **every** run, whatever their tier: they cost no credits.
+  - Companies with status `error` or `not_covered` go through step 3 (Firecrawl) as
+    before, subject to the tier gate and the morning-only rule below.
+- If `pending.json` is missing or stale (12 hours or older), say so in the run summary
+  and handle every company through step 3 as before.
+- `pending.json` jobs already passed the code filters (title, India location, posted
+  within 2 days, smallest stated "N years" requirement at most 2). They still go through
+  steps 4-5 in full: the code filters are a floor, not the decision.
+- `pending.json` keeps a candidate for 72 hours, so the same job appears in several
+  consecutive runs. Dedup #1 against `Seen` (by normalized `job_url`, and by
+  `company` + `job_id` when `job_id` is set) is what keeps it from being logged twice.
+- Freshness for feed jobs: use `posted_date` when set; when it is null, use
+  `first_seen_by_feed` as the posted date.
+
+### 3. Discover listings + cheap URL dedup (per company, Firecrawl)
+Process each company in `companies.yaml` **that is not a feed company this run** (see
+2b). **Do this before opening any job-description (JD) pages** — it is what keeps
+credits/time low.
+- **Firecrawl runs only on the morning run** (IST hour < 12). The afternoon and evening
+  runs are feed-only: they process `pending.json` and make zero Firecrawl calls. This
+  keeps the monthly credit use where it was before the feeds were added.
+- **Tier gate (which Firecrawl companies run this morning):** include a company only if
+  its `tier` is due, based on the IST time from step 1 and the `run_times` in `profile.md`:
+  - `tier: A` and `tier: B` → every **morning run**.
+  - `tier: C` → only the **morning run of Monday and Thursday** (weekday ∈ {Mon, Thu}).
   Skip companies not due; they're covered on their next scheduled cadence. The rule is
   derived purely from the timestamp, so no extra state is needed.
-- Create an exact due-company ledger before scanning. Every due company must finish in
-  exactly one terminal state: `unchanged`, `scanned`, or `error`. A company is `scanned`
+- Create an exact due-company ledger before scanning. Feed companies (step 2b) are due
+  on every run and finish as `feed`. Every due company must finish in
+  exactly one terminal state: `feed`, `unchanged`, `scanned`, or `error`. A company is `scanned`
   only after all its listing candidates have been accounted for. Never silently defer a
   due company because of token/context budget.
 - Read `references/firecrawl-tuning.md` once and apply its credit levers to **every**
@@ -196,7 +230,8 @@ Process each company in `companies.yaml`. **Do this before opening any job-descr
 
 ### 9. Run summary
 - End with a brief transcript summary using exact counts from the due-company ledger:
-  due = unchanged + scanned + error. Report the funnel as candidates listed → seen →
+  due = feed + unchanged + scanned + error. Name the companies whose feed status was
+  `error` this run (they fell back to Firecrawl or wait for the next morning run). Report the funnel as candidates listed → seen →
   unseen → JD opened + inline JD used + JD error → kept → rows logged. Flag any `# verify`
   companies whose ATS you confirmed so the config can be updated.
 - If any due company lacks a terminal state or the candidate funnel does not reconcile,

@@ -16,17 +16,18 @@ do not hardcode them in the skill.
 ## Schedule / time
 
 - **timezone:** `Asia/Kolkata` (IST)
-- **cadence:** 1 run per day (cut from 3 on 2026-10-21: 3 runs/day used ~2,700
-  Firecrawl credits/month against a 1,000-credit plan).
-- **run_times:** `09:00` IST (cron `30 3 * * *` UTC). If you add afternoon/evening slots,
-  keep exactly **one** slot before 12:00 IST or the once-a-day tiers misfire.
-- **morning_run:** the `09:00` IST slot = the only run with IST hour < 12. This is the run
-  that also scans the once-a-day (B) and twice-a-week (C) tiers.
-- **company tiers:** each company in `companies.yaml` has a `tier` controlling scan
-  frequency (derived purely from the IST timestamp — no stored state):
-  - `A` = every run (all 3 slots) — highest-volume junior SDE hirers
-  - `B` = once/day, the **morning run only** (IST hour < 12, i.e. the `08:00` slot)
-  - `C` = ~2x/week, the morning run of **Monday & Thursday** (IST hour < 12 and weekday Mon/Thu)
+- **cadence (2026-12-08):** 3 routine runs per day. Companies with a free JSON feed are
+  collected by the GitHub Action `job feeds` (07:15 / 13:15 / 19:15 IST) at no credit
+  cost and judged on every run. Firecrawl is used only on the morning run, for companies
+  with no feed or whose feed failed. (History: 3 Firecrawl runs/day used ~2,700 credits a
+  month against a 1,000-credit plan, so it was cut to 1 run on 2026-10-21.)
+- **run_times:** `08:00`, `14:00`, `20:00` IST. Keep exactly **one** slot before 12:00
+  IST: that is the only run that uses Firecrawl. A single `09:00` slot also works; it
+  just finds feed jobs later in the day.
+- **morning_run:** the slot with IST hour < 12. The only run that calls Firecrawl.
+- **company tiers** (Firecrawl companies only; feed companies are checked every run):
+  - `A`, `B` = every morning run
+  - `C` = the morning run of **Monday & Thursday**
 - **week_anchor_monday:** `2026-08-17`
   # Monday used to compute sequential week numbers: NN = floor((thisMonday - anchor)/7) + 1.
   # Set this to the Monday of (or before) your first real run. Default = week of first build.

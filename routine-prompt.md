@@ -8,8 +8,8 @@ which is search-only), **Gmail**, and **Composio** connectors. Firecrawl Full Ac
 is attached to the routine. Composio must already have the active Google
 Sheets connection alias `Job_Hustlin`. Add a **Schedule** trigger with the 3 daily
 IST times pinned in `config/profile.md`: **08:00 / 14:00 / 20:00**. Keep exactly one
-morning slot (`08:00`) — the tier gate treats the IST hour < 12 run as the once-a-day
-(Tier B) and twice-a-week (Tier C) scan, so two morning slots would double-scan them.
+morning slot (`08:00`): it is the only run that calls Firecrawl, so two morning slots
+would double the credit use. The other two runs only judge the free feed results.
 
 ---
 
@@ -31,9 +31,11 @@ workflow for this run:
 2. Through Composio's active `Job_Hustlin` Google Sheets connection, open only the
    spreadsheet ID in `config/profile.md`; ensure the `Seen` and current week tabs exist
    (create them if missing) per `references/sheet-format.md`.
-3. For every company in `config/companies.yaml`, use the Firecrawl connector to find
-   currently-open software-engineering roles, using the matching `references/ats-*.md`
-   pattern (fall back to `references/ats-generic.md` when needed).
+3. Read `state/pending.json` and `state/feed_health.json` (skill step 2b). Companies the
+   free feed covered are judged from `pending.json` with no Firecrawl calls. On the
+   morning run only, use the Firecrawl connector for the remaining due companies in
+   `config/companies.yaml`, using the matching `references/ats-*.md` pattern (fall back
+   to `references/ats-generic.md` when needed).
 4. Filter strictly with `references/matching-rubric.md`: keep only core software-developer
    (SDE/SWE) roles requiring 0–2 years, on-site in India (prefer Bengaluru, Hyderabad,
    Noida, Gurgaon). Exclude internships, ML/AI, data science, research, and anything
