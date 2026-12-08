@@ -83,6 +83,9 @@ title_deny:
   - rf
   - asic
   - vlsi
+  - rtl
+  - soc
+  - physical design
   - verification engineer
   - analog
   - mechanical
