@@ -1,0 +1,274 @@
+{
+ "generated_at": "2026-12-08T11:14:58+00:00",
+ "companies": {
+  "Google": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Microsoft": {
+   "status": "error",
+   "error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=software%20engineer&location=India&sort_b",
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Amazon": {
+   "status": "ok",
+   "listed": 50,
+   "passed_filters": 6,
+   "new": 6,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Apple": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Meta": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Nvidia": {
+   "status": "ok",
+   "listed": 20,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Adobe": {
+   "status": "ok",
+   "listed": 20,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Salesforce": {
+   "status": "ok",
+   "listed": 20,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Uber": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Atlassian": {
+   "status": "ok",
+   "listed": 209,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Oracle": {
+   "status": "ok",
+   "listed": 25,
+   "passed_filters": 1,
+   "new": 1,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Cisco": {
+   "status": "error",
+   "error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Qualcomm": {
+   "status": "ok",
+   "listed": 10,
+   "passed_filters": 1,
+   "new": 1,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "ServiceNow": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "SAP Labs": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Intuit": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Walmart Global Tech": {
+   "status": "ok",
+   "listed": 20,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "PayPal": {
+   "status": "ok",
+   "listed": 17,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Visa": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Flipkart": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Swiggy": {
+   "status": "ok",
+   "listed": 7,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "PhonePe": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Meesho": {
+   "status": "ok",
+   "listed": 61,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Rippling": {
+   "status": "ok",
+   "listed": 5,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Zomato": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Razorpay": {
+   "status": "ok",
+   "listed": 15,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "CRED": {
+   "status": "ok",
+   "listed": 10,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Groww": {
+   "status": "ok",
+   "listed": 10,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Zerodha": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Sprinklr": {
+   "status": "error",
+   "error": "HTTP 429 for https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs",
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Postman": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Zeta": {
+   "status": "ok",
+   "listed": 37,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Dream11": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Rubrik": {
+   "status": "ok",
+   "listed": 229,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Databricks": {
+   "status": "ok",
+   "listed": 836,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Confluent": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "MongoDB": {
+   "status": "ok",
+   "listed": 432,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "D. E. Shaw": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Tower Research Capital": {
+   "status": "ok",
+   "listed": 90,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Graviton Research Capital": {
+   "status": "ok",
+   "listed": 22,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "WorldQuant": {
+   "status": "ok",
+   "listed": 81,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Optiver": {
+   "status": "ok",
+   "listed": 0,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Arcesium": {
+   "status": "ok",
+   "listed": 44,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "Goldman Sachs": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  },
+  "Morgan Stanley": {
+   "status": "ok",
+   "listed": 10,
+   "passed_filters": 0,
+   "new": 0,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "JPMorgan Chase": {
+   "status": "ok",
+   "listed": 25,
+   "passed_filters": 3,
+   "new": 3,
+   "at": "2026-12-08T11:14:58+00:00"
+  },
+  "American Express": {
+   "status": "not_covered",
+   "reason": "no verified JSON feed; routine uses Firecrawl"
+  }
+ }
+}
