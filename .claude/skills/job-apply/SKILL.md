@@ -30,7 +30,10 @@ with their own resume and answers. One job at a time, every step visible in thei
   (any case). If `auto_fit_threshold` is `all`, also queue every `New` row with an empty
   J. If it is a number, also queue rows with an empty J and Fit (column G) at or above
   it. Never queue a row whose J is `no`.
-- Skip any job whose company + title or URL is already in `apply_log.md` as applied.
+- Skip any job whose company + title or URL is already in `apply_log.md` as applied,
+  closed or skipped. A job logged as `Blocked` (account, sign-in, captcha, a missing
+  answer) is NOT done: retry it on every run, because the user fixes those between runs
+  (signs up, saves a password, adds an answer). Put retried jobs first in the queue.
 - Skip a row whose title matches a `title_deny` entry in `config/filters.yaml` (rows
   logged before that filter existed, such as "in Test" / SDET roles): log it once in
   `apply_log.md` as `Skipped: filter (<entry>)` and do not open it.
