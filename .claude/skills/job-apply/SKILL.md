@@ -31,6 +31,9 @@ with their own resume and answers. One job at a time, every step visible in thei
   J. If it is a number, also queue rows with an empty J and Fit (column G) at or above
   it. Never queue a row whose J is `no`.
 - Skip any job whose company + title or URL is already in `apply_log.md` as applied.
+- Skip a row whose title matches a `title_deny` entry in `config/filters.yaml` (rows
+  logged before that filter existed, such as "in Test" / SDET roles): log it once in
+  `apply_log.md` as `Skipped: filter (<entry>)` and do not open it.
 - Order by Fit, highest first. Stop the session after `max_per_session` jobs.
 - Show the user the queue (company, title, fit) in one short list, then start.
 
@@ -89,6 +92,20 @@ with their own resume and answers. One job at a time, every step visible in thei
      the Status values for the user to paste, plus a one-line reminder to give that
      account edit access to the sheet.
 6. Close the tab (keep it open only for `Filled`) and go to the next job.
+
+## Unattended runs (scheduled task)
+When the prompt says **unattended**, nobody is at the PC. Every "stop and ask" above
+becomes "do not submit, record, move on":
+- A required question with no answer in answers.md, a guessed field, an unusual consent,
+  a timed assessment, a cover letter that must be invented: do not submit. Set Status
+  `Blocked: needs <short reason>` (for a question, quote it) and log it in `apply_log.md`
+  with the question text, so the user can add the answer to answers.md once.
+- `submit_mode: review` in an unattended run: fill nothing, log the queue and stop
+  (review needs a person).
+- Never wait for input. Finish the queue, close every tab you opened, then end with the
+  end-of-session message as the last thing printed (it lands in the run log).
+- If the Chrome tools do not load or `tabs_context_mcp` fails, log one line
+  `Chrome not connected` in `apply_log.md` and stop.
 
 ## 4. End of session
 One short message: applied N, filled and waiting N, blocked N (by reason, with the
