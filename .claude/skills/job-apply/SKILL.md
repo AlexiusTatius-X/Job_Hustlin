@@ -27,8 +27,9 @@ with their own resume and answers. One job at a time, every step visible in thei
   (`get_values`, range `'<tab>'!A1:J600`). Compute the tab names as `sheet-format.md`
   says, or list the tabs and take the two newest `Week NN` tabs.
 - A row is queued when column I (Status) is `New` and column J (Apply) is `yes`
-  (any case). If `auto_fit_threshold` is a number, also queue rows with an empty J and
-  Fit (column G) at or above it. Never queue a row whose J is `no`.
+  (any case). If `auto_fit_threshold` is `all`, also queue every `New` row with an empty
+  J. If it is a number, also queue rows with an empty J and Fit (column G) at or above
+  it. Never queue a row whose J is `no`.
 - Skip any job whose company + title or URL is already in `apply_log.md` as applied.
 - Order by Fit, highest first. Stop the session after `max_per_session` jobs.
 - Show the user the queue (company, title, fit) in one short list, then start.
