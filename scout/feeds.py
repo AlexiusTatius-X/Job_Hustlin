@@ -237,15 +237,22 @@ def f_oracle(c):
     out = []
     for r in reqs:
         rid = r["Id"]
+        j = job(c["name"], r.get("Title"), r.get("PrimaryLocation"), tmpl.format(rid), rid,
+                r.get("PostedDate"), extra={"workplace": r.get("WorkplaceType")})
 
-        def fetch(rid=rid):
+        def fetch(rid=rid, j=j):
             d = jget(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
                      f"&finder=ById;Id=%22{rid}%22,siteNumber={site}")
             it = (d.get("items") or [{}])[0]
+            # The list often gives only the country ("India"); the detail record names the cities.
+            cities = [x.get("TownOrCity") for x in (it.get("workLocation") or []) + (it.get("otherWorkLocations") or [])]
+            cities = list(dict.fromkeys(x for x in cities if x))
+            if cities and "," not in j["location"]:
+                j["location"] = "; ".join(cities) + ", " + (j["location"] or "India")
             return text_of(it.get("ExternalDescriptionStr")) + "\n" + text_of(it.get("ExternalQualificationsStr")) + \
                 "\n" + text_of(it.get("ExternalResponsibilitiesStr"))
-        out.append(job(c["name"], r.get("Title"), r.get("PrimaryLocation"), tmpl.format(rid), rid,
-                       r.get("PostedDate"), jd_fetch=fetch, extra={"workplace": r.get("WorkplaceType")}))
+        j["_jd_fetch"] = fetch
+        out.append(j)
     return out
 
 
