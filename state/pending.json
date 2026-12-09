@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T00:21:35+00:00",
+ "generated_at": "2026-12-09T13:42:10+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 2226,
-  "passed_filters": 16,
-  "new": 6,
-  "jd_fetched": 4,
+  "listed": 2233,
+  "passed_filters": 18,
+  "new": 3,
+  "jd_fetched": 2,
   "jd_errors": 0,
   "rejected_by_exp": 3
  },

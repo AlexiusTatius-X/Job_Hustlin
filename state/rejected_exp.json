@@ -78,5 +78,29 @@
   "min_years": 4,
   "evidence": "espect  Required qualifications, capabilities, and skills   Minimum 4+ years of applied experience in software development   BE/BSc degr",
   "at": "2026-12-09T00:21:35+00:00"
+ },
+ {
+  "company": "Amazon",
+  "role_title": "Software Development Engineer",
+  "job_url": "https://www.amazon.jobs/en/jobs/10624127/software-development-engineer",
+  "min_years": 3,
+  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
+  "at": "2026-12-09T13:42:10+00:00"
+ },
+ {
+  "company": "Oracle",
+  "role_title": "Java Full Stack developer-NetSuite",
+  "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/353126",
+  "min_years": 5,
+  "evidence": " or master’s degree in computer engineering or equivalent.  5+ years of experience in developing software products with good exp",
+  "at": "2026-12-09T13:42:10+00:00"
+ },
+ {
+  "company": "Qualcomm",
+  "role_title": "Silicon Validation Engineer",
+  "job_url": "https://careers.qualcomm.com/careers/job/446721734572",
+  "min_years": 4,
+  "evidence": "e in Electronics, Electrical or RF/Microwave Engineering.   4 to 10 years of hands-on experience in SI/PI lab characterization, high-",
+  "at": "2026-12-09T13:42:10+00:00"
  }
 ]
