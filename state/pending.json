@@ -1,15 +1,109 @@
 {
- "generated_at": "2026-12-11T17:11:06+00:00",
+ "generated_at": "2026-12-12T16:06:51+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 2216,
-  "passed_filters": 10,
-  "new": 4,
-  "jd_fetched": 4,
-  "jd_errors": 0,
-  "rejected_by_exp": 3
+  "listed": 2294,
+  "passed_filters": 17,
+  "new": 7,
+  "jd_fetched": 3,
+  "jd_errors": 4,
+  "rejected_by_exp": 1
  },
  "jobs": [
+  {
+   "company": "Microsoft",
+   "role_title": "Technical Support Engineering",
+   "location": "India, Telangana, Hyderabad",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557113247",
+   "job_id": "1970393557113247",
+   "posted_date": "2026-12-12",
+   "jd_text": "Overview \n Microsoft Customer and Partner Solutions-Core (MCAPS) accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster and turn innovation into measurable business impact. Through deep technical expertise and differentiated go-to-market execution, we win competitively, capture market share, and scale repeatable growth motions. We differentiate through value creation - delivering world-class, AI-powered customer experiences that accelerate adoption, strengthen loyalty, and create sustainable competitive advantage, driving growth that outpaces the market.\n Within MCAPS - Core, the Customer Service & Support (CSS) organization builds trust and confidence for every person and organization through delivering a seamless support experience. In CSS, we are powered by Microsoft’s AI technology to help consumers, businesses, partners, and more, resolve their issues quickly and securely, helping prevent future problems from occurring and achieving more from their Microsoft investment.\n In the Customer Service & Support (CSS) team we are looking for people with a passion for delivering customer success. As a Technical Support Engineer, you will own, troubleshoot, and solve customers’ technical issues. This opportunity will allow you to accelerate your career growth, hone your problem-solving, collaboration and research skills, and develop your technical proficiency.\n Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond.\n Responsibilities \n • Case Resolution & Daily Operations: You resolve complex issues through thorough analysis; lead investigations using analytics and AI diagnostics; model case-handling standards; mentor others on AI-assisted troubleshooting and CARES behaviors — communicating effectively, taking accountability, being resourceful, showing empathy, and assessing the situation.\n• Readiness & Knowledge Management: You create readiness content and share knowledge with peers; use AI and other tools to improve technical knowledge.\n• Security: You apply secure troubleshooting practices; ensure documentation meets compliance.\n• Product/Process Improvement: You drive improvements in case quality, consistency, and troubleshooting; partner across teams to address issue trends.\n Qualifications \n Required/minimum qualifications\nBachelor's Degree in Computer Science, Information Technology (IT), or related field AND 1+ year(s) of technical support, technical consulting experience, or information technology experience OR equivalent experience.\nLanguage Qualification\nEnglish Language: fluent in reading, writing and speaking.\n Additional Preferred Qualifications:\nGood knowledge on Office 365 identities and provisioning \n Knowledge and understanding of Office 365 Subscription Admin roles \n Good understanding of Commerce mechanisms (Payments, Credits, Refunds, Invoices and Credit Cards, Volume Licensing and other purchase channels) \n Good understanding of Microsoft’s cloud offerings \n Some knowledge of SAP \n Commerce or related Office 365 experience \n Ability to adjust to an agile environment \n Good collaborative and leadership skills\n Ability to meet Microsoft, customer and / or government security screening requirements are required for this role. These requirements include, but are not limited to the following specialized security screenings: Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud Background Check upon hire / transfer and every two years thereafter.\n This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.\n Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Technical Support Engineering"
+   },
+   "min_years_stated": 1,
+   "first_seen_by_feed": "2026-12-12T16:06:51+00:00"
+  },
+  {
+   "company": "Microsoft",
+   "role_title": "Software Engineer- II",
+   "location": "India, Telangana, Hyderabad",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557131342",
+   "job_id": "1970393557131342",
+   "posted_date": "2026-12-11",
+   "jd_text": "",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Software Engineering"
+   },
+   "jd_error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/position_details?position_id=1970393557131342&domain=microsoft.com&hl=en",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2026-12-12T16:06:51+00:00"
+  },
+  {
+   "company": "Microsoft",
+   "role_title": "Software Engineer",
+   "location": "India, Karnataka, Bangalore",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
+   "job_id": "1970393556913319",
+   "posted_date": "2026-12-11",
+   "jd_text": "",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Software Engineering"
+   },
+   "jd_error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/position_details?position_id=1970393556913319&domain=microsoft.com&hl=en",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2026-12-12T16:06:51+00:00"
+  },
+  {
+   "company": "Microsoft",
+   "role_title": "Software Engineer II",
+   "location": "India, Telangana, Hyderabad",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557114317",
+   "job_id": "1970393557114317",
+   "posted_date": "2026-12-11",
+   "jd_text": "",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Software Engineering"
+   },
+   "jd_error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/position_details?position_id=1970393557114317&domain=microsoft.com&hl=en",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2026-12-12T16:06:51+00:00"
+  },
+  {
+   "company": "Microsoft",
+   "role_title": "Software Engineer II",
+   "location": "India, Telangana, Hyderabad",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557007064",
+   "job_id": "1970393557007064",
+   "posted_date": "2026-12-11",
+   "jd_text": "",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Software Engineering"
+   },
+   "jd_error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/position_details?position_id=1970393557007064&domain=microsoft.com&hl=en",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2026-12-12T16:06:51+00:00"
+  },
+  {
+   "company": "Qualcomm",
+   "role_title": "FPGA Prototyping & Emulation Methodologies Engineer, Staff",
+   "location": "Noida, Uttar Pradesh, India",
+   "job_url": "https://careers.qualcomm.com/careers/job/446722619781",
+   "job_id": "446722619781",
+   "posted_date": "2026-12-11",
+   "jd_text": "Company: \nQualcomm India Private Limited \n Job Area: \nEngineering Group, Engineering Group > CAD Engineering \n General Summary: \n As a leading technology innovator, Qualcomm pushes the boundaries of what’s possible to enable next-generation experiences and drives transformation to help create a smarter, connected future for all. As a Qualcomm Computer Aided Design (CAD) Development Engineer, you will develop CAD software engineering methods, theories, and research techniques and deliver software and automation for cutting-edge, world class products. Qualcomm CAD Development Engineers collaborate with cross-functional teams to drive and incorporate the latest design solutions in the production program.\n Minimum Qualifications: \n• Bachelor's degree in Engineering, Information Systems, Computer Science, or related field and 4+ years of CAD experience, EDA experience, or related work experience. \n OR\nMaster's degree in Engineering, Information Systems, Computer Science, or related field and 3+ years of CAD experience, EDA experience, or related work experience. \n OR\nPhD in Engineering, Information Systems, Computer Science, or related field and 2+ years of CAD experience, EDA experience, or related work experience. \n Senior Engineer – FPGA Prototyping & Emulation Methodologies \n Role Overview \n We are seeking an experienced Senior Engineer to develop and enhance scalable FPGA prototyping and hardware emulation methodologies for complex IP, Core, and SoC designs. The role involves methodology development, automation, design integration, debugging, and performance optimization, working closely with design, verification, CAD, and EDA vendor teams. \n Key Responsibilities \n Develop and maintain FPGA prototyping, hardware emulation, and simulation flows for IP/Core and SoC designs. \n Enable design integration, compilation, elaboration, synthesis, build, execution, and debugging. \n Develop automation and reusable infrastructure using Python, Perl, Tcl, Shell, and C++. \n Debug complex RTL, gate-level netlist, testbench, library, and tool-related issues. \n Develop methodologies for signal visibility, waveform generation, and hardware debug. \n Optimize flow performance, scalability, reliability, and execution efficiency. \n Support DFT, power-aware/UPF, and transactor-based verification use cases. \n Collaborate with cross-functional teams and EDA vendors to resolve technical challenges and enable new capabilities. \n Required Skills \n 5+ years of experience in FPGA prototyping, hardware emulation or EDA methodology development. \n Strong understanding of Verilog/SystemVerilog, digital design, RTL verification, and Linux environments . \n Hands-on experience with FPGA prototyping, hardware emulation, or large-scale simulation flows. \n Strong programming/scripting skills in Python, Perl, Tcl, Shell, or C++ . \n Good understanding of compilation, elaboration, synthesis, gate-level netlists, and debugging. \n Strong analytical, problem-solving, and communication skills. \n Preferred Skills \n FPGA synthesis, partitioning, timing constraints, and implementation flows. \n C++ development, data structures, algorithms, and performance optimization. \n Gate-level simulation, RTL-to-netlist correlation, and waveform debugging. \n DFT, UPF, UVM/UVC, and transactor-based verification. \n SoC/IP integration, EDA tool development, and automation frameworks. \n Distributed computing, compute-farm infrastructure, and regression automation. \n Education \n Bachelor's or Master's degree in Electrical/Electronics Engineering, Computer Engineering, Computer Science, or a related field. \n 8+ years relevant experience\n Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). \n Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. \n To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. \n If you would like more information about this role, please contact Qualcomm Careers .",
+   "extra": {
+    "workplace": "onsite",
+    "department": "CAD Engineering"
+   },
+   "min_years_stated": 2,
+   "first_seen_by_feed": "2026-12-12T16:06:51+00:00"
+  },
   {
    "company": "Walmart Global Tech",
    "role_title": "STAFF, SOFTWARE ENGINEER",
@@ -120,44 +214,6 @@
    },
    "min_years_stated": null,
    "first_seen_by_feed": "2026-12-10T04:41:39+00:00"
-  },
-  {
-   "company": "Amazon",
-   "role_title": "Software Dev Engineer I, Amazon University Talent Acquisition",
-   "location": "Bengaluru, Karnataka, IND",
-   "job_url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-   "job_id": "10623018",
-   "posted_date": "2026-12-08",
-   "jd_text": "BASIC QUALIFICATIONS\n- Bachelor's degree or above in computer science, computer engineering, or related field\n- Knowledge of Computer Science fundamentals such as object-oriented design, algorithm design, data structures, problem solving, and complexity analysis.\n- Knowledge of programming languages such as C/C++, Python, Java or Perl\nPREFERRED QUALIFICATIONS\n- Previous technical internship(s).\n- Experience with distributed, multi-tiered systems, algorithms, and relational databases.\n- Experience in optimization mathematics such as linear programming and nonlinear optimization.\n- Effectively articulate technical challenges and solutions.\n- Adept at handling ambiguous or undefined problems as well as ability to think abstractly.\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\nDESCRIPTION\n\"This role is intended for 2026 and 2025 graduates only.\"\nAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. The focus we have on our customers is why we are one of the world’s most beloved brands – customer obsession is part of our company DNA. Our Software Development Engineers (SDEs) use cutting-edge technology to solve complex problems and get to see the impact of their work first-hand. The challenges SDEs solve for at Amazon are big and influence millions of customers, sellers, and products around the world. We are looking for individuals who are passionate about creating new products, features, and services from scratch while managing ambiguity and the pace of a company where development cycles are measured in weeks, not years. If this sounds interesting to you, apply and come chart your own path at Amazon.\nApplications are reviewed on a rolling basis. For an update on your status, or to confirm your application was submitted successfully, please login to your candidate portal. NOTE: Amazon works with a high volume of applicants, so we appreciate your patience as we review applications\nKey job responsibilities\n• Collaborate with experienced cross-disciplinary Amazonians to conceive, design, and bring innovative products and services to market.\n• Design and build innovative technologies in a large distributed computing environment and help lead fundamental changes in the industry.\n• Create solutions to run predictions on distributed systems with exposure to innovative technologies at incredible scale and speed.\n• Build distributed storage, index, and query systems that are scalable, fault-tolerant, low cost, and easy to manage/use.\n• Design and code the right solutions starting with broadly defined problems.\n• Work in an agile environment to deliver high-quality software.",
-   "extra": {},
-   "min_years_stated": null,
-   "first_seen_by_feed": "2026-12-09T00:21:35+00:00"
-  },
-  {
-   "company": "Oracle",
-   "role_title": "Advanced Services Engineer 2",
-   "location": "India",
-   "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/351386",
-   "job_id": "351386",
-   "posted_date": "2026-12-08",
-   "jd_text": "Applies basic understanding of product features, tools, and configurations to provide guidance to customers. Completes assigned tasks to support optimizations (e.g. automation) of solutions and technical delivery. Provides proactive and reactive technical assistance in close cooperation with Support and Product Development teams. Assists customers with routine software updates, upgrades, configuration, and incident remediation and begins to educate customers on product features, upgrades, and best practices. Generates and maintains customer deliverables and documentation to help customers implement solutions with some supervision. Performs problem analysis with some guidance, providing documented technical solutions ready for customers to implement, test, and maintain. Begins to leverage customer insights to identify new service offerings and learns to deliver presentations and assists in consulting with clients on solutions with guidance.\n\nKey Responsibilities \n Technical Leadership: \n -Applies basic understanding of product features, tools, and configurations to provide guidance to customers. \n -Begins to specialize in a set of Oracle technologies, products, and best practices, staying updated with industry trends and advancements. \n -Completes assigned tasks to support optimizations or efficiency efforts (e.g., automation, streamlined processes, elimination of redundant effort) under leadership. \n Service Delivery: \n -Provides proactive and reactive remote or onsite technical assistance in close cooperation with Support and Product Development teams, under some supervision. \n -Independently assists customers with routine software updates, upgrades, configuration, and incident remediation, seeking assistance when needed. \n -Begins to analyze new issues encountered by customers by learning to perform thorough technical root cause investigations. \n -Provides post-project lessons learned from technology implementation or project. \n Global Customer Engagement & Education: \n -Supports customer relationships by addressing technical needs and assisting in solution delivery to meet operational goals, with some guidance. \n -Begins to educate customers on product features, upgrades, and patches, and promotes best practices for technology stability, maintainability, upgradeability, and performance, with some guidance. \n -Attends customer meetings and begins to provide technical input, as needed. \n Technical Design & Documentation: \n -Generates and maintains customer deliverables and documentation to help customers implement solutions, with some supervision. \n -Performs problem analysis and investigation, providing documented technical solutions ready for customers to implement, test and maintain, with some guidance. \n -Begins to participate in solution design reviews with senior engineers. \n -Applies some understanding of design trends and existing tools to begin supporting solution quality and maintain relevance. \n Influence & Collaboration: \n -Participates in internal team collaboration to support the alignment of technical deliverables with broader project goals, with minimal guidance. \n -Gains exposure to customer's technology roadmap through team discussions. \n Innovation & Business Development: \n -Collects customer input and shares observations with peers or managers to support alignment with existing services. \n -Begins to leverage customer insights to identify new service offerings and engagement methods. \n -Begins to identify sales opportunities for additional services of by aligning Oracle capabilities with evolving customer requirements. \n -Learns about sales opportunities for customized client solutions. \n -Learns to deliver presentations and assists in consulting with clients on solutions with guidance. \n -Applies foundational technical knowledge to support value proposition discussions with customers under guidance. \n Core Responsibilities \n Collaboration & Partnership: \n -Collaborates within and across teams to better understand expectations and achieve shared objectives. Leverages a foundational understanding of business, stakeholder, and/or customer needs to provide effective support with limited guidance. Actively listens and asks questions to enhance collaboration. \n Continuous Improvement: \n -Identifies and recommends ideas to increase efficiency and effectiveness of processes, protocols, and workflows with some guidance. \n Planning & Execution: \n -Tracks timelines and budgets with minimal supervision, ensuring work is completed in a timely manner and is in alignment with project requirements. Prioritizes and adjusts work as resources or timelines change, with some guidance. \n Problem Solving: \n -Identifies and addresses issues, escalating problems to senior staff as needed in accordance with standard procedures. Compiles and reviews information from multiple sources to troubleshoot standard and non-standard errors. \n Continuous Learning: \n -Seeks opportunities to gain knowledge and learn new skills aligned with industry trends and best practices. Utilizes feedback and training to improve skills.",
-   "extra": {
-    "workplace": ""
-   },
-   "min_years_stated": null,
-   "first_seen_by_feed": "2026-12-09T00:21:35+00:00"
-  },
-  {
-   "company": "Walmart Global Tech",
-   "role_title": "STAFF, SOFTWARE ENGINEER",
-   "location": "IN KA BANGALORE Home Office PTPP2",
-   "job_url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/STAFF--SOFTWARE-ENGINEER_R-2658156-1",
-   "job_id": "R-2658156",
-   "posted_date": "2026-12-09",
-   "jd_text": "Position Summary... \nDrives the execution of multiple business plans and projects by identifying customer and operational needs; developing and communicating business plans and priorities; removing barriers and obstacles that impact performance; providing resources; identifying performance standards; measuring progress and adjusting performance accordingly; developing contingency plans; and demonstrating adaptability and supporting continuous learning. Provides supervision and development opportunities for associates by selecting and training; mentoring; assigning duties; building a team-based work environment; establishing performance expectations and conducting regular performance evaluations; providing recognition and rewards; coaching for success and improvement; and promoting a belonging mindset in the workplace. Promotes and supports company policies, procedures, mission, values, and standards of ethics and integrity by training and providing direction to others in their use and application; ensuring compliance with them; and utilizing and supporting the Open Door Policy. Ensures business needs are being met by evaluating the ongoing effectiveness of current plans, programs, and initiatives; consulting with business partners, managers, co-workers, or other key stakeholders; soliciting, evaluating, and applying suggestions for improving efficiency and cost-effectiveness; and participating in and supporting community outreach events. \n What you'll do... \n About Team: \n The International Technology team enables Walmart's stores and eCommerce operations across the world, with platforms used in most markets where Walmart has a presence outside the US. Our Customer Engagement group focuses on building platforms responsible for acquiring new customers and re-engaging existing ones. We own the foundational systems that drive the end-to-end shopping experience — spanning account identity & authentication, customer profiles, payments, and post order experience.\n What you'll do: \n • Drive design, development, implementation and documentation\n • Interact with Walmart engineering teams across geographies to leverage expertise and contribute to the tech community.\n • Engage with Product Management and Business to drive the agenda, set your priorities and deliver awesome products.\n • Drive the success of the implementation by applying technical skills, to design and build enhanced processes and technical solutions in support of strategic initiatives.\n • Work closely with the Architects and cross functional teams and follow established practices for the delivery of solutions meeting QCD (Quality, Cost & Delivery). Within the established architectural guidelines.\n • You will work with engineering teams to create high level and low level designs, drive design discussion and technical decisions.\n What you'll bring: \n • 10+ years of experience in design and development of highly-scalable applications and platform development.\n • Strong computer science fundamentals: data structures, algorithms, design patterns.\n • Hands on experience in Microservices, RESTful webservices development in Java (SpringBoot, Dropwizard or equivalent framework).\n • In depth knowledge of Cloud Architecture, Microservice Architecture and related stacks (Service Registry, ELK / Splunk, Microservices, VMs, etc.) and container technologies (Docker, Kubernetes, etc.)\n • Work exposure on agile methodologies, DevOps, CI/CD development environments/tools: Git, Maven, Jenkins\n • Demonstrated end-to-end ownership for development and design of least one cloud-based project.\n • Strong hands on development skills to prototype technical solutions.\n About Walmart Global Tech \n Imagine working in an environment where one line of code can make life easier for hundreds of millions of people. That’s what we do at Walmart Global Tech. We’re a team of software engineers, data scientists, cybersecurity expert's and service professionals within the world’s leading retailer who make an epic impact and are at the forefront of the next retail disruption. People are why we innovate, and people power our innovations. We are people-led and tech-empowered.\n We train our team in the skillsets of the future and bring in experts like you to help us grow. We have roles for those chasing their first opportunity as well as those looking for the opportunity that will define their career.\n Here, you can kickstart a great career in tech, gain new skills and experience for virtually every industry, or leverage your expertise to innovate at scale, impact millions and reimagine the future of retail.\n Work \n Walmart’s culture sets us apart, and we know being together helps us innovate, learn and grow great careers. This role is based in our Bangalore office for daily work, with the flexibility for associates to manage their personal lives\n Benefits \n Beyond our great compensation package, you can receive incentive awards for your performance. Other great perks include a host of best-in-class benefits maternity and parental leave, PTO, health benefits, and much more.\n Equal Opportunity Employer: \n Walmart, Inc. is an Equal Opportunity Employer – By Choice. We believe we are best equipped to help our associates, customers and the communities we serve live better when we really know them. That means understanding, respecting and valuing diversity- unique styles, experiences, identities, ideas and opinions – while being inclusive of all people.\n Minimum Qualifications... \n Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications. \nMinimum Qualifications:Option 1: Bachelor's degree in computer science, computer engineering, computer information systems, software engineering, or related area and 4 years’ experience in software engineering or related area.Option 2: 6 years’ experience in software engineering or related area. \n Preferred Qualifications... \n Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications. \nMaster’s degree in Computer Science, Computer Engineering, Computer Information Systems, Software Engineering, or related area and 2 years' experience in software engineering or related area \n Primary Location... \nBlock- 1, Prestige Tech Pacific Park, Sy No. 38/1, Outer Ring Rd Kadubeesanahalli , India",
-   "extra": {},
-   "min_years_stated": 2,
-   "first_seen_by_feed": "2026-12-09T00:21:35+00:00"
   }
  ]
 }
