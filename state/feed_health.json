@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:04:01+00:00",
+ "generated_at": "2026-12-14T16:24:14+00:00",
  "companies": {
   "Google": {
    "status": "not_covered",
@@ -8,16 +8,16 @@
   "Microsoft": {
    "status": "ok",
    "listed": 10,
-   "passed_filters": 6,
-   "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "passed_filters": 5,
+   "new": 3,
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Amazon": {
    "status": "ok",
    "listed": 50,
    "passed_filters": 2,
-   "new": 2,
-   "at": "2026-12-13T15:04:01+00:00"
+   "new": 0,
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Apple": {
    "status": "not_covered",
@@ -30,21 +30,19 @@
   "Nvidia": {
    "status": "error",
    "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Adobe": {
-   "status": "ok",
-   "listed": 20,
-   "passed_filters": 0,
-   "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "status": "error",
+   "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Salesforce": {
    "status": "ok",
    "listed": 20,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Uber": {
    "status": "not_covered",
@@ -52,29 +50,29 @@
   },
   "Atlassian": {
    "status": "ok",
-   "listed": 202,
+   "listed": 200,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Oracle": {
    "status": "ok",
    "listed": 25,
-   "passed_filters": 2,
-   "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "passed_filters": 3,
+   "new": 3,
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Cisco": {
    "status": "error",
    "error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Qualcomm": {
    "status": "ok",
    "listed": 10,
-   "passed_filters": 1,
-   "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "passed_filters": 3,
+   "new": 3,
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "ServiceNow": {
    "status": "not_covered",
@@ -91,14 +89,14 @@
   "Walmart Global Tech": {
    "status": "ok",
    "listed": 20,
-   "passed_filters": 2,
-   "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "passed_filters": 1,
+   "new": 1,
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "PayPal": {
    "status": "error",
    "error": "HTTP 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Visa": {
    "status": "not_covered",
@@ -113,7 +111,7 @@
    "listed": 5,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "PhonePe": {
    "status": "not_covered",
@@ -121,17 +119,17 @@
   },
   "Meesho": {
    "status": "ok",
-   "listed": 62,
+   "listed": 63,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Rippling": {
    "status": "ok",
    "listed": 2,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Zomato": {
    "status": "not_covered",
@@ -139,24 +137,24 @@
   },
   "Razorpay": {
    "status": "ok",
-   "listed": 20,
+   "listed": 22,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "CRED": {
    "status": "ok",
-   "listed": 6,
+   "listed": 8,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Groww": {
    "status": "ok",
-   "listed": 11,
+   "listed": 10,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Zerodha": {
    "status": "not_covered",
@@ -165,7 +163,7 @@
   "Sprinklr": {
    "status": "error",
    "error": "HTTP 429 for https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs",
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Postman": {
    "status": "not_covered",
@@ -176,7 +174,7 @@
    "listed": 33,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Dream11": {
    "status": "not_covered",
@@ -184,17 +182,17 @@
   },
   "Rubrik": {
    "status": "ok",
-   "listed": 230,
+   "listed": 226,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Databricks": {
    "status": "ok",
-   "listed": 802,
+   "listed": 798,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Confluent": {
    "status": "not_covered",
@@ -202,10 +200,10 @@
   },
   "MongoDB": {
    "status": "ok",
-   "listed": 450,
+   "listed": 452,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "D. E. Shaw": {
    "status": "not_covered",
@@ -213,38 +211,38 @@
   },
   "Tower Research Capital": {
    "status": "ok",
-   "listed": 90,
+   "listed": 89,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Graviton Research Capital": {
    "status": "ok",
    "listed": 22,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "WorldQuant": {
    "status": "ok",
-   "listed": 81,
+   "listed": 80,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Optiver": {
    "status": "ok",
    "listed": 0,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Arcesium": {
    "status": "ok",
    "listed": 39,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "Goldman Sachs": {
    "status": "not_covered",
@@ -255,14 +253,14 @@
    "listed": 10,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "JPMorgan Chase": {
    "status": "ok",
    "listed": 25,
    "passed_filters": 1,
    "new": 0,
-   "at": "2026-12-13T15:04:01+00:00"
+   "at": "2026-12-14T16:24:14+00:00"
   },
   "American Express": {
    "status": "not_covered",
