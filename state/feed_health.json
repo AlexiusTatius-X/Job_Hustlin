@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:16:23+00:00",
+ "generated_at": "2026-12-18T14:26:29+00:00",
  "companies": {
   "Google": {
    "status": "not_covered",
@@ -8,14 +8,14 @@
   "Microsoft": {
    "status": "error",
    "error": "HTTP 429 for https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=software%20engineer&location=India&sort_b",
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Amazon": {
    "status": "ok",
    "listed": 50,
    "passed_filters": 1,
-   "new": 1,
-   "at": "2026-12-18T07:16:23+00:00"
+   "new": 0,
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Apple": {
    "status": "not_covered",
@@ -28,19 +28,19 @@
   "Nvidia": {
    "status": "error",
    "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Adobe": {
    "status": "error",
    "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Salesforce": {
    "status": "ok",
    "listed": 20,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Uber": {
    "status": "not_covered",
@@ -51,26 +51,26 @@
    "listed": 0,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Oracle": {
    "status": "ok",
    "listed": 25,
    "passed_filters": 5,
-   "new": 5,
-   "at": "2026-12-18T07:16:23+00:00"
+   "new": 0,
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Cisco": {
-   "status": "ok",
-   "listed": 17,
-   "passed_filters": 0,
-   "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "status": "error",
+   "error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Qualcomm": {
-   "status": "error",
-   "error": "HTTP 429 for https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=software%20engineer&location=India&sort_by=timest",
-   "at": "2026-12-18T07:16:23+00:00"
+   "status": "ok",
+   "listed": 10,
+   "passed_filters": 4,
+   "new": 2,
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "ServiceNow": {
    "status": "not_covered",
@@ -85,18 +85,14 @@
    "reason": "no verified JSON feed; routine uses Firecrawl"
   },
   "Walmart Global Tech": {
-   "status": "ok",
-   "listed": 20,
-   "passed_filters": 1,
-   "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "status": "error",
+   "error": "HTTP 429 for https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs",
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "PayPal": {
-   "status": "ok",
-   "listed": 20,
-   "passed_filters": 2,
-   "new": 2,
-   "at": "2026-12-18T07:16:23+00:00"
+   "status": "error",
+   "error": "HTTP 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Visa": {
    "status": "not_covered",
@@ -108,10 +104,10 @@
   },
   "Swiggy": {
    "status": "ok",
-   "listed": 10,
+   "listed": 13,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "PhonePe": {
    "status": "not_covered",
@@ -122,12 +118,12 @@
    "listed": 64,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Rippling": {
    "status": "error",
    "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs",
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Zomato": {
    "status": "not_covered",
@@ -138,32 +134,30 @@
    "listed": 25,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "CRED": {
    "status": "ok",
    "listed": 14,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Groww": {
    "status": "ok",
    "listed": 10,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Zerodha": {
    "status": "not_covered",
    "reason": "no verified JSON feed; routine uses Firecrawl"
   },
   "Sprinklr": {
-   "status": "ok",
-   "listed": 9,
-   "passed_filters": 0,
-   "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "status": "error",
+   "error": "HTTP 429 for https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs",
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Postman": {
    "status": "not_covered",
@@ -174,7 +168,7 @@
    "listed": 32,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Dream11": {
    "status": "not_covered",
@@ -182,17 +176,17 @@
   },
   "Rubrik": {
    "status": "ok",
-   "listed": 232,
+   "listed": 234,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Databricks": {
    "status": "ok",
-   "listed": 754,
+   "listed": 752,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Confluent": {
    "status": "not_covered",
@@ -200,10 +194,10 @@
   },
   "MongoDB": {
    "status": "ok",
-   "listed": 449,
+   "listed": 450,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "D. E. Shaw": {
    "status": "not_covered",
@@ -214,35 +208,35 @@
    "listed": 89,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Graviton Research Capital": {
    "status": "ok",
    "listed": 21,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "WorldQuant": {
    "status": "ok",
    "listed": 79,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Optiver": {
    "status": "ok",
    "listed": 0,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Arcesium": {
    "status": "ok",
    "listed": 37,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "Goldman Sachs": {
    "status": "not_covered",
@@ -253,12 +247,12 @@
    "listed": 10,
    "passed_filters": 0,
    "new": 0,
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "JPMorgan Chase": {
    "status": "error",
    "error": "HTTP 302 for https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisition",
-   "at": "2026-12-18T07:16:23+00:00"
+   "at": "2026-12-18T14:26:29+00:00"
   },
   "American Express": {
    "status": "not_covered",
