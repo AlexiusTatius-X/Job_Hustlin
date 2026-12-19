@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19T13:37:17+00:00",
+ "generated_at": "2026-12-19T17:56:25+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 2015,
-  "passed_filters": 27,
-  "new": 4,
-  "jd_fetched": 4,
+  "listed": 1974,
+  "passed_filters": 23,
+  "new": 0,
+  "jd_fetched": 0,
   "jd_errors": 0,
-  "rejected_by_exp": 1
+  "rejected_by_exp": 0
  },
  "jobs": [
   {
