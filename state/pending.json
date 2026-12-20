@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T17:56:25+00:00",
+ "generated_at": "2026-12-20T07:07:10+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 1974,
-  "passed_filters": 23,
+  "listed": 1967,
+  "passed_filters": 13,
   "new": 0,
   "jd_fetched": 0,
   "jd_errors": 0,
@@ -302,35 +302,6 @@
    },
    "min_years_stated": 1,
    "first_seen_by_feed": "2026-12-17T07:47:44+00:00"
-  },
-  {
-   "company": "Oracle",
-   "role_title": "Core Infrastructure Engineer 2",
-   "location": "BENGALURU, KARNATAKA, India",
-   "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/353999",
-   "job_id": "353999",
-   "posted_date": "2026-12-15",
-   "jd_text": "As a Member of Technical Staff, you will be responsible for helping build, test, deploy and operate highly scalable services for Oracle Cloud Infrastructure’s Cryptography division, Key Management Service. You should be a rock-solid coder who can dive deep into any part of the stack and low-level systems. You should value simplicity and scale, work comfortably in a collaborative and agile environment. Your passion for excellence combined with your experience helps you to be an outstanding technical contributor. You should be an expert communicator to both technical and non-technical stakeholders in multiple locations around the globe. Most importantly, you should be a team player, someone who is eager to learn, and willing to do whatever it takes to help the team succeed.\n\nRequired Skills \n BS or MS degree in Computer Science or equivalent \n Minimum 2 years in a software-engineering related position \n Strong programming skills in Java or similar OO languages \n Strong knowledge of microservices, data structures, algorithms, operating systems, and distributed systems. \n Solid understanding of relational databases, NoSQL systems, storage, and distributed persistence \n Excellent troubleshooting, debugging, and performance tuning skills \n Strong knowledge of Linux/Unix fundamentals is highly desirable \n Knowledge and working experience in cryptography is highly desirable \n Responsibilities \n Develop and operate highly available and scalable services \n Enhance multiple security areas; in particular data encryption at rest and Hardware Security Modules (HSMs) \n Implement new features according to the specifications \n Debug, root cause and fix issues",
-   "extra": {
-    "workplace": ""
-   },
-   "min_years_stated": null,
-   "first_seen_by_feed": "2026-12-16T21:56:30+00:00"
-  },
-  {
-   "company": "Qualcomm",
-   "role_title": "DFT Engineer",
-   "location": "Bangalore, India",
-   "job_url": "https://careers.qualcomm.com/careers/job/446722116480",
-   "job_id": "446722116480",
-   "posted_date": "2026-12-16",
-   "jd_text": "Company: \nQualcomm India Private Limited \n Job Area: \nEngineering Group, Engineering Group > ASICS Engineering \n General Summary: \n As a leading technology innovator, Qualcomm pushes the boundaries of what's possible to enable next-generation experiences and drives communication and data processing transformation to help create a smarter, connected future for all. As a Qualcomm ASIC Engineer, you will define, model, design (digital and/or analog), optimize, verify, validate, implement, and document IP (block/SoC) development for a variety of high performance, high quality, low power world class products. Qualcomm Engineers collaborate with cross-functional groups to determine product execution path. \n Minimum Qualifications: \n• Bachelor's degree in Science, Engineering, or related field and 3+ years of ASIC design, verification, validation, integration, or related work experience.\n OR\nMaster's degree in Science, Engineering, or related field and 2+ years of ASIC design, verification, validation, integration, or related work experience.\n OR\nPhD in Science, Engineering, or related field and 1+ year of ASIC design, verification, validation, integration, or related work experience. \n Preferred Qualifications: \n • Master's degree in Electrical/Electronic Engineering, Computer Engineering, or Computer Science. \n • 5+ years of ASIC design, verification, validation, integration, or related work experience.\n• 2 + years of experience with architecture and design tools .\n• 2 + years of experience with scripting tools and programming languages .\n • 2 + years of experience with design verification methods. \n • 1 + year of work experience in a role requiring interaction with senior leadership (e.g., Director level and above). \n Principal Duties & Responsibilities: \n • Leverages ASIC knowledge and experience to define, model, design (digital and/or analog), optimize, verify, validate, implement, and document IP (block/SoC) development for a variety of high performance, high quality, low power products.\n • Creates architectures, circuit specifications, logic designs, and/or system simulations based on system-level requirements.\n • Collaborates across teams (e.g., software architecture, hardware architecture) to develop and execute an implementation strategy that meets system requirements and customer needs.\n • Evaluates all aspects of complex process flow from high-level design to synthesis, place and route, timing and power use, and verification or similarly for custom circuit design/layout flow.\n • Utilizes tools/applications (e.g., RTL to GDS Flow, Virtuoso) to execute and enable architecture and design of multiple blocks/SoC or IC Packages.\n • Writes and reviews detailed technical documentation for EDA/IP/ASIC projects.\n Level of Responsibility: \n • Works independently with minimal supervision.\n • Provides supervision/guidance to other team members.\n • Decision-making may affect work beyond immediate work group.\n • Requires verbal and written communication skills to convey information. May require basic negotiation, influence, tact, etc. \n • Has a moderate amount of influence over key organizational decisions (e.g., is consulted by senior leadership to make key decisions).\n • Tasks require multiple steps which can be performed in various orders; some planning, problem-solving, and prioritization must occur to complete the tasks effectively.\n Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). \n Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. \n To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. \n If you would like more information about this role, please contact Qualcomm Careers .",
-   "extra": {
-    "workplace": "onsite",
-    "department": "ASICS Engineering"
-   },
-   "min_years_stated": 1,
-   "first_seen_by_feed": "2026-12-16T21:56:30+00:00"
   }
  ]
 }
