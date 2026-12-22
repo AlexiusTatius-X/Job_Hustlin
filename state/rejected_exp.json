@@ -1,62 +1,6 @@
 [
  {
   "company": "Amazon",
-  "role_title": "Software Development Engineer, Vendor Experience",
-  "job_url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience",
-  "min_years": 3,
-  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Amazon",
-  "role_title": "SAP ABAP and BTP Developer, AWS Fintech",
-  "job_url": "https://www.amazon.jobs/en/jobs/10621824/sap-abap-and-btp-developer-aws-fintech",
-  "min_years": 7,
-  "evidence": "sulting in the software or Internet industries experience - 7+ years of design, implementation, or consulting in applications an",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Amazon",
-  "role_title": "Software Dev Engineer II, 3P Pricing",
-  "job_url": "https://www.amazon.jobs/en/jobs/10621648/software-dev-engineer-ii-3p-pricing",
-  "min_years": 3,
-  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Amazon",
-  "role_title": "Software Development Engineer, Device OS",
-  "job_url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os",
-  "min_years": 3,
-  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Amazon",
-  "role_title": "Software Dev Engineer II, Ads AI Core Infra",
-  "job_url": "https://www.amazon.jobs/en/jobs/10621188/software-dev-engineer-ii-ads-ai-core-infra",
-  "min_years": 3,
-  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Amazon",
-  "role_title": "Software Development Engineer, Seller and AM GenAI Tools",
-  "job_url": "https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools",
-  "min_years": 3,
-  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Oracle",
-  "role_title": "Platform Software Engineer 2",
-  "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/341695",
-  "min_years": 3,
-  "evidence": "ated technical field, or equivalent practical experience.   At least 3 years of software engineering experience developing and supportin",
-  "at": "2026-12-08T11:14:58+00:00"
- },
- {
-  "company": "Amazon",
   "role_title": "Software Development Engineer, Amazon",
   "job_url": "https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon",
   "min_years": 3,
@@ -374,5 +318,29 @@
   "min_years": 6,
   "evidence": "Information Systems, Computer Science, or related field and 8+ years of Software Engineering or related work experience.   OR Ma",
   "at": "2026-12-22T07:59:12+00:00"
+ },
+ {
+  "company": "Amazon",
+  "role_title": "Software Development Engineer, Alexa Kids Experience",
+  "job_url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience",
+  "min_years": 3,
+  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
+  "at": "2026-12-22T20:02:27+00:00"
+ },
+ {
+  "company": "Amazon",
+  "role_title": "Software Development Engineer, Alexa Kids Experience",
+  "job_url": "https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience",
+  "min_years": 3,
+  "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
+  "at": "2026-12-22T20:02:27+00:00"
+ },
+ {
+  "company": "Salesforce",
+  "role_title": "PMTS, Software Engineering",
+  "job_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
+  "min_years": 10,
+  "evidence": "luding AI/LLM-enabled capabilities   Minimum Requirements   10+ years of software engineering experience building production syst",
+  "at": "2026-12-22T20:02:27+00:00"
  }
 ]
