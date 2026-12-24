@@ -1,15 +1,55 @@
 {
- "generated_at": "2026-12-23T19:42:56+00:00",
+ "generated_at": "2026-12-24T07:54:47+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 1983,
-  "passed_filters": 8,
-  "new": 3,
-  "jd_fetched": 2,
-  "jd_errors": 0,
-  "rejected_by_exp": 0
+  "listed": 1949,
+  "passed_filters": 13,
+  "new": 6,
+  "jd_fetched": 5,
+  "jd_errors": 1,
+  "rejected_by_exp": 3
  },
  "jobs": [
+  {
+   "company": "Microsoft",
+   "role_title": "Technical Support Engineering- SHA",
+   "location": "India, Karnataka, Bangalore",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557038945",
+   "job_id": "1970393557038945",
+   "posted_date": "2026-12-24",
+   "jd_text": "Overview \n MCAPS-Core accelerates customer outcomes and business growth. By uniting product, engineering, marketing, sales, customer success, and partners around a common customer mission, we help customers realize value faster and turn innovation into measurable business impact. Through deep technical expertise and differentiated go-to-market execution, we win competitively, capture market share, and scale repeatable growth motions. We differentiate through value creation - delivering world-class, AI-powered customer experiences that accelerate adoption, strengthen loyalty, and create sustainable competitive advantage, driving growth that outpaces the market.\n Within MCAPS - Core, the Customer Service & Support (CSS) organization builds trust and confidence for every person and organization through delivering a seamless support experience. In CSS, we are powered by Microsoft’s AI technology to help consumers, businesses, partners, and more, resolve their issues quickly and securely, helping prevent future problems from occurring and achieving more from their Microsoft investment.\n Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond.\n Responsibilities \n Bachelor's Degree in Computer Science, Information Technology (IT), or related field AND 1+ years of technical support, technical consulting experience, or information technology experience OR 3+ years of technical support, technical consulting experience, or information technology experience OR equivalent experienceRequired Experience File Storage• User Accounts and Access Control• Event Logs and Auditing• Performance, Resource Monitor• Networking (TCP, IP)Experience in one or more of these areas desirableFailover ClusteringResilient Storage technology (clustering, storage spaces)Server management toolsHyper-V management and VM deploymentNetwork Tracing and analysisNetwork Virtualisation (Hyper-V, SDN)Troubleshooting performance issues using PerfMon and other toolsAzure fundamentals with experience in resource deployment using ARM templates, bicep. etc has context menu \n Qualifications \n Response and Resolution: You own, investigate and solve customer technical issues. You collaborate within and across teams, leveraging troubleshooting tools and practices.\n• Readiness: You lead or participate in building communities with peer delivery roles and, where appropriate, share your knowledge. \n• You develop specific technical and professional proficiency to enable you to resolve customer issues, through training and readiness.• Product/Process Improvement: You identify potential product defects and escalate appropriately to resolve, contributing to Microsoft product improvements.\n This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.\n Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Technical Support Engineering"
+   },
+   "min_years_stated": 1,
+   "first_seen_by_feed": "2026-12-24T07:54:47+00:00"
+  },
+  {
+   "company": "Cisco",
+   "role_title": "Software Engineer",
+   "location": "Bangalore, India",
+   "job_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2034672-1",
+   "job_id": "2034672",
+   "posted_date": "2026-12-24",
+   "jd_text": "Meet the Team\n Cisco helps people, businesses and communities connect securely and put technology to work.\n The Webex Developer Platform team helps external developers, customers and partners build on Webex. We create and operate the capabilities behind developer.webex.com, including public APIs, SDKs, webhooks, events, developer portal experiences, sandboxes and integrations with customer systems.\n We are also building a centralized Software Factory for every role involved in delivering and supporting Webex products. Its agentic systems and reusable harnesses provide relevant context, approved tools, evaluations, observability and review gates. They help people plan, design, build, document, test, release and support software safely.\n This is a backend-focused role on a team that spans engineering, developer support, product and UX. We learn from developers, improve the platform and share what we build through examples, technical sessions and events such as Cisco Live and WebexOne. Our team works across India, North America and Europe.\n Your Impact\n You will build and operate backend capabilities for the Webex Developer Platform and contribute to the Software Factory.\n Implement small to medium features for APIs, microservices, webhooks and event-driven integrations, working with technical leaders on design, dependencies, security and operational needs.\n Build reliable services that account for authentication, retries, concurrency, duplicate events, failures and observability.\n Improve the developer journey through capabilities that support SDKs, portal workflows, sandboxes, examples and app integrations.\n Build agentic systems and reusable harnesses in the centralized Software Factory. Integrate tools and relevant context, orchestrate tasks, evaluate results and handle failures so workflows can be reused across roles and teams with human oversight.\n Write and maintain tests, review code—including AI-assisted changes—and investigate performance, reliability and production issues.\n Work with product, UX and developer support to turn feedback into improvements. Document trade-offs and share progress in reviews and demos.\n Minimum Qualifications\n Bachelor’s degree with 1 - 4 years of related experience, or a master’s degree with no prior experience.\n Ability to explain component-level backend design, including APIs, data flows, retries, concurrency and duplicate events.\n Experience implementing, debugging and profiling maintainable backend code in Java, Python or Node.js, through projects or professional work.\n Experience writing unit and functional tests, reviewing code and checking AI-assisted changes for correctness and edge cases.\n Working knowledge of CI/CD, containers and observability for releases, incident triage and service performance investigation.\n Preferred Qualifications\n Experience with Java and Spring or Quarkus, Python or Node.js services, Kafka, or event-driven integrations.\n Experience with JavaScript or TypeScript, SDKs, developer examples, accessible interfaces or frontend development.\n Familiarity with Docker or Kubernetes, Jenkins or GitHub Actions, and Maven, Gradle or npm. Familiarity with integration, UI, load or other non-functional testing.\n Experience building agentic systems or coding-agent harnesses, including tool integration, context management, evaluations, permission boundaries or failure recovery.\n Clear technical writing and presentation skills, with the ability to coordinate across teams and follow through on details.\n Working with Us\n Work from Cisco’s Bengaluru office at least three days each week. Join a scheduled PagerDuty on-call rotation after onboarding. We build, test, deploy and operate the services we own, use Cisco-approved AI tools and remain accountable for every change.\n Why Cisco? \n At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.\n Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere. \n We are Cisco, and our power starts with you. \n Disclaimer \n To ensure that we hire the best talent in the right way, we follow a strict hiring process and recently, Cisco has been made aware of fraudulent recruiters claiming to be from the company. Please be advised that any communication from Cisco about careers will:\n be in direct response to an application you have submitted through the company career site\n begin with screening or an interview\n originate from a Cisco email address, and\n be conducted across email, phone, or WebEx\n Cisco will never make a job offer without conducting an interview process or ask you for money in any way. If you have been requested to apply for a role or have received an offer from a site other than https://careers.cisco.com or cisco.wd5.myworkday.com , do not provide any personal identifying information, including your Aadhaar or other personal identifying number, birth certificate, banking information, driver's license, or passport.\nIf you are the target of a recruiting scam, consider filing a report with your local law enforcement authorities. Cisco bears no responsibility, and cannot be held liable, for any claims, damages, expenses, or other inconvenience resulting from or in any way connected to recruiting scams.",
+   "extra": {},
+   "min_years_stated": 1,
+   "first_seen_by_feed": "2026-12-24T07:54:47+00:00"
+  },
+  {
+   "company": "Cisco",
+   "role_title": "Software Engineer (004)",
+   "location": "Bangalore, India",
+   "job_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--004-_2034667-1",
+   "job_id": "2034667",
+   "posted_date": "2026-12-24",
+   "jd_text": "",
+   "extra": {},
+   "jd_error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer--004-_2034667-1",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2026-12-24T07:54:47+00:00"
+  },
   {
    "company": "Amazon",
    "role_title": "Business Intelligence Engineer II, Minerva",
