@@ -1,21 +1,5 @@
 [
  {
-  "company": "Salesforce",
-  "role_title": "Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)",
-  "job_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
-  "min_years": 12,
-  "evidence": "at makes AI outputs reliable, secure and production-ready.  12+ years of professional full-stack software development experience,",
-  "at": "2026-12-16T12:54:07+00:00"
- },
- {
-  "company": "Oracle",
-  "role_title": "Application Solution Developer 2",
-  "job_url": "https://careers.oracle.com/en/sites/jobsearch/job/353801",
-  "min_years": 3,
-  "evidence": "a related discipline, or equivalent practical experience. - 3+ years of software development experience, including hands-on deve",
-  "at": "2026-12-16T12:54:07+00:00"
- },
- {
   "company": "Amazon",
   "role_title": "Front-End Engineer II, Transportation Financial System",
   "job_url": "https://www.amazon.jobs/en/jobs/10632953/front-end-engineer-ii-transportation-financial-system",
@@ -230,5 +214,13 @@
   "min_years": 3,
   "evidence": "BASIC QUALIFICATIONS - 3+ years of non-internship professional software development experie",
   "at": "2026-12-30T08:42:07+00:00"
+ },
+ {
+  "company": "Microsoft",
+  "role_title": "Software Engineer II",
+  "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557078654",
+  "min_years": 3,
+  "evidence": " Bachelor's degree in computer science or related areas and 5+ years of experience. Or a Master’s degree with 3+ years of experi",
+  "at": "2026-12-30T20:27:18+00:00"
  }
 ]
