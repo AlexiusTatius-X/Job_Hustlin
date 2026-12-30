@@ -1,15 +1,30 @@
 {
- "generated_at": "2026-12-29T20:58:04+00:00",
+ "generated_at": "2026-12-30T08:42:07+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 1902,
-  "passed_filters": 6,
-  "new": 0,
-  "jd_fetched": 0,
+  "listed": 1906,
+  "passed_filters": 7,
+  "new": 2,
+  "jd_fetched": 1,
   "jd_errors": 0,
-  "rejected_by_exp": 0
+  "rejected_by_exp": 1
  },
  "jobs": [
+  {
+   "company": "Microsoft",
+   "role_title": "Software Engineer",
+   "location": "India, Telangana, Hyderabad",
+   "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557136868",
+   "job_id": "1970393557136868",
+   "posted_date": "2026-12-30",
+   "jd_text": "Overview \n Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond. \n We're looking for curious, driven engineers who've worked across the full lifecycle of high-throughput, multi-tenant cloud services. You think carefully about component design, treat error handling as a first-class concern, and take pride in code that's clean, well-factored, thoroughly tested, and easy for the next person to maintain.\n Responsibilities \n - Build and ship large-scale distributed services and solutions. - Champion modern engineering practices and raise the bar through design reviews. - Own system design across well-defined interfaces and multiple components, review code, and let telemetry and data guide your decisions. - Deliver best-in-class engineering: components that are modular, secure, reliable, diagnosable, actively monitored, and reusable. - Grow test coverage, stand up and maintain integration tests, and drive problem areas to resolution. Balance testability, portability, reliability, and maintainability and know when code is genuinely ready to ship. - Partner with product and engineering leaders to deliver cohesive, end-to-end customer experiences grounded in real customer and partner needs. - Keep Live Site healthy: troubleshoot issues and continuously improve automation, reliability, and monitoring.\n Qualifications \n - Bachelor’s degree in Computer Science or related technical field - 2+ years of technical engineering experience with coding in languages such as C, C++, C#, Java, JavaScript, or Python - 2+ years of experience designing, developing, or maintaining secure software systems, with applied knowledge of authentication, data protection, access control, and secure coding practices.\n - Experience designing, building, and operating scalable, highly available cloud services or distributed systems on platforms such as Azure, AWS, GCP, or comparable cloud environments, with production ownership, CI/CD pipeline integration, and automated testing practices. - Experience building or integrating AI/ML-powered systems or workflows, including safe handling of model outputs, orchestration, or agent-based systems.\n This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.\n Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.",
+   "extra": {
+    "workplace": "onsite",
+    "department": "Software Engineering"
+   },
+   "min_years_stated": 2,
+   "first_seen_by_feed": "2026-12-30T08:42:07+00:00"
+  },
   {
    "company": "Salesforce",
    "role_title": "Software Engineering, MTS (Backend)",
