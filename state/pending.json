@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T08:38:15+00:00",
+ "generated_at": "2026-12-31T20:42:18+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 1901,
-  "passed_filters": 6,
-  "new": 4,
-  "jd_fetched": 4,
+  "listed": 1934,
+  "passed_filters": 4,
+  "new": 0,
+  "jd_fetched": 0,
   "jd_errors": 0,
-  "rejected_by_exp": 1
+  "rejected_by_exp": 0
  },
  "jobs": [
   {
@@ -158,36 +158,6 @@
    },
    "min_years_stated": 1,
    "first_seen_by_feed": "2026-12-28T23:32:03+00:00"
-  },
-  {
-   "company": "Qualcomm",
-   "role_title": "Synthesis Engineer",
-   "location": "Bangalore, India",
-   "job_url": "https://careers.qualcomm.com/careers/job/446722995032",
-   "job_id": "446722995032",
-   "posted_date": "2026-12-28",
-   "jd_text": "Company: \nQualcomm India Private Limited \n Job Area: \nEngineering Group, Engineering Group > ASICS Engineering \n General Summary: \n Requirements: \n undefined\n Looking for a highly talented and a technically strong leader with an eye for quality to lead a high performing and talented team of engineers in the implementation domain for Display Sub-System.\n Able to handle multiple project execution that are time critical and complex\n Able to communicate effectively with all stakeholders across the organization\n Able to collaborate with cross functional teams for upholding the best practices and enabling smooth execution\n Focus on improving execution efficiency and improve on the optimizations in area, power and performance.\n Able to grow the team in terms of technical depth and size as we do more and more projects\n Able to innovate and bring fresh ideas\n Bachelor’s or master’s degree in engineering with 9-13+ Years of experience.\n Should have strong understanding and in-depth knowledge of Physical Synthesis and Synthesis methodologies with leading industry standard tools.\n Experience with writing timing constraints for synthesis, STA, timing closure and pipelining at different levels for performance optimization and timing closure.\n Experience in all aspects of timing closure for multi-clock domain designs.\n Should be familiar with MCMM synthesis and optimization.\n Should have good understanding of low-power design implementation using UPF.\n Experience with scripting language such as Perl/ Python, TCL.\n Experience with different power optimization flows or technique such as clock gating.\n Should be able to work independently with design, DFT and PD team for netlist delivery, timing constraints validation\n Should be able to handle ECOs and formal verification and maintain high quality matrix\n Responsibilities include:\n Synthesis, LEC, Low power checks, Memory BIST insertion, Constraints validation.\n Development of signoff quality constraints and the development of power intent constraints.\n May also include running RTL Lint, CLP, MEMBIST, DFT DRC etc.\n TCL script development in addition to running/analyzing/debugging designs.\n Hands on with Synopsys DCG/Genus/Fusion Compiler.\n Hands on with Synopsys Prime Time including constraint development for complex blocks with multiple clock domains.\n Hands on with Cadence Conformal LEC and Cadence Conformal Low Power including UPF development\n Experience with either RTL development or Physical Design is also a plus\n Minimum Qualifications: \n• Bachelor's degree in Science, Engineering, or related field and 4+ years of ASIC design, verification, validation, integration, or related work experience.\n OR\nMaster's degree in Science, Engineering, or related field and 3+ years of ASIC design, verification, validation, integration, or related work experience.\n OR\nPhD in Science, Engineering, or related field and 2+ years of ASIC design, verification, validation, integration, or related work experience. \n Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). \n Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. \n To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. \n If you would like more information about this role, please contact Qualcomm Careers .",
-   "extra": {
-    "workplace": "onsite",
-    "department": "ASICS Engineering"
-   },
-   "min_years_stated": 2,
-   "first_seen_by_feed": "2026-12-28T08:52:35+00:00"
-  },
-  {
-   "company": "Qualcomm",
-   "role_title": "Engineer, Staff - PCIE",
-   "location": "Hyderabad, Telangāna, India",
-   "job_url": "https://careers.qualcomm.com/careers/job/446722999830",
-   "job_id": "446722999830",
-   "posted_date": "2026-12-28",
-   "jd_text": "Company: \nQualcomm India Private Limited \n Job Area: \nEngineering Group, Engineering Group > Software Engineering \n General Summary: \n Work Experience: \n 9 -12 years in Software Engineering \n Prior work experience in PCIE is preferred. \n Responsibilities \n Collaborate with multiple cross-functional teams (HW design, architecture and SW) across geos to design and develop PCIE SW drivers and/or new features \n Interface with hardware verification and SW test teams for validation of existing and new HW/SW features \n Ability to correlate information and analysis across multiple technical areas and drive issues to closure \n Maintain current PCIE SW with bug fixes and enhancements \n Preferred qualifications \n Proficient in the C programming language \n Deep understanding of device driver concepts on any OS (Linux, Windows, Zephyr etc.) \n Good understanding of PCIE protocol basics \n OS device driver development and debugging experience \n Familiarity with using AI skills is desirable \n Good experience in using debug tools like JTAG and Windbg \n Experience in using Lecroy PCIE analyzer (not mandatory) \n Minimum Qualifications: \n• Bachelor's degree in Engineering, Information Systems, Computer Science, or related field and 4+ years of Software Engineering or related work experience. \n OR\nMaster's degree in Engineering, Information Systems, Computer Science, or related field and 3+ years of Software Engineering or related work experience.\n OR\nPhD in Engineering, Information Systems, Computer Science, or related field and 2+ years of Software Engineering or related work experience.\n• 2+ years of work experience with Programming Language such as C, C++, Java, Python, etc. \n Applicants : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). \n Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. \n To all Staffing and Recruiting Agencies : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. \n If you would like more information about this role, please contact Qualcomm Careers .",
-   "extra": {
-    "workplace": "onsite",
-    "department": "Software Engineering"
-   },
-   "min_years_stated": 2,
-   "first_seen_by_feed": "2026-12-28T08:52:35+00:00"
   }
  ]
 }
