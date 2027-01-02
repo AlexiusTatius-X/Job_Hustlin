@@ -1,15 +1,41 @@
 {
- "generated_at": "2027-01-01T21:01:44+00:00",
+ "generated_at": "2027-01-02T08:32:45+00:00",
  "bootstrap": false,
  "stats": {
-  "listed": 1868,
-  "passed_filters": 1,
-  "new": 0,
+  "listed": 1842,
+  "passed_filters": 2,
+  "new": 2,
   "jd_fetched": 0,
-  "jd_errors": 0,
+  "jd_errors": 2,
   "rejected_by_exp": 0
  },
  "jobs": [
+  {
+   "company": "Cisco",
+   "role_title": "Software Engineer – AI/ML",
+   "location": "Bangalore, India",
+   "job_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033877-1",
+   "job_id": "2033877",
+   "posted_date": "2026-12-31",
+   "jd_text": "",
+   "extra": {},
+   "jd_error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033877-1",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2027-01-02T08:32:45+00:00"
+  },
+  {
+   "company": "Cisco",
+   "role_title": "Software Engineer – AI/ML",
+   "location": "Bangalore, India",
+   "job_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033880",
+   "job_id": "2033880",
+   "posted_date": "2026-12-31",
+   "jd_text": "",
+   "extra": {},
+   "jd_error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer---AI-ML_2033880",
+   "min_years_stated": null,
+   "first_seen_by_feed": "2027-01-02T08:32:45+00:00"
+  },
   {
    "company": "Walmart Global Tech",
    "role_title": "STAFF, SOFTWARE ENGINEER",
